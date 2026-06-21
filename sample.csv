@@ -1,22 +1,21 @@
-| UserName       | Age | City       | FavoriteGenre | Interstellar | Inception | John Wick | Avengers | Tenet | Arrival | The Martian | Blade Runner 2049 |
-| -------------- | --- | ---------- | ------------- | ------------ | --------- | --------- | -------- | ----- | ------- | ----------- | ----------------- |
-| Rahul Sharma   | 22  | Delhi      | Sci-Fi        | 5            | 5         | 3         | 4        | 5     | 4       | 5           | 4                 |
-| Priya Verma    | 21  | Mumbai     | Action        | 4            | 4         | 5         | 5        | 3     | 2       | 3           | 2                 |
-| Aman Gupta     | 24  | Noida      | Sci-Fi        | 5            | 5         | 2         | 3        | 5     | 5       | 4           | 5                 |
-| Neha Singh     | 23  | Jaipur     | Romance       | 2            | 3         | 2         | 4        | 2     | 3       | 2           | 1                 |
-| Arjun Mehta    | 25  | Pune       | Action        | 3            | 4         | 5         | 5        | 4     | 2       | 3           | 2                 |
-| Simran Kaur    | 22  | Chandigarh | Sci-Fi        | 5            | 5         | 3         | 4        | 5     | 5       | 5           | 4                 |
-| Rohit Yadav    | 26  | Lucknow    | Action        | 2            | 2         | 5         | 5        | 2     | 1       | 2           | 1                 |
-| Ananya Patel   | 21  | Ahmedabad  | Sci-Fi        | 5            | 4         | 3         | 4        | 5     | 4       | 4           | 5                 |
-| Karan Malhotra | 23  | Delhi      | Action        | 2            | 3         | 5         | 5        | 2     | 2       | 2           | 1                 |
-| Sneha Joshi    | 22  | Pune       | Sci-Fi        | 5            | 5         | 3         | 4        | 4     | 5       | 5           | 4                 |
-| Vivek Kumar    | 24  | Patna      | Thriller      | 4            | 5         | 4         | 3        | 5     | 4       | 4           | 5                 |
-| Pooja Sharma   | 20  | Delhi      | Romance       | 2            | 2         | 2         | 4        | 1     | 2       | 2           | 1                 |
-| Aditya Jain    | 23  | Gurugram   | Sci-Fi        | 5            | 5         | 2         | 3        | 5     | 5       | 4           | 5                 |
-| Riya Kapoor    | 21  | Mumbai     | Romance       | 3            | 3         | 2         | 4        | 2     | 3       | 2           | 2                 |
-| Mohit Arora    | 25  | Noida      | Action        | 2            | 3         | 5         | 5        | 2     | 1       | 2           | 1                 |
-| Ishita Gupta   | 22  | Jaipur     | Sci-Fi        | 5            | 5         | 3         | 4        | 5     | 4       | 5           | 4                 |
-| Yash Bansal    | 24  | Chandigarh | Thriller      | 4            | 5         | 4         | 3        | 5     | 5       | 4           | 5                 |
-| Kavya Nair     | 23  | Kochi      | Romance       | 2            | 3         | 2         | 4        | 2     | 2       | 2           | 1                 |
-| Harsh Agarwal  | 22  | Delhi      | Sci-Fi        | 5            | 5         | 3         | 4        | 5     | 5       | 5           | 5                 |
-| Meera Iyer     | 21  | Chennai    | Romance       | 2            | 2         | 1         | 4        |       |         |             |                   |
+UserName,Age,City,FavoriteGenre,Interstellar,Inception,John Wick,Avengers,Tenet,Arrival,The Martian,Blade Runner 2049
+Rahul Sharma,22,Delhi,Sci-Fi,5,5,3,4,5,4,5,4
+Priya Verma,21,Mumbai,Action,4,4,5,5,3,2,3,2
+Aman Gupta,24,Noida,Sci-Fi,5,5,2,3,5,5,4,5
+Neha Singh,23,Jaipur,Romance,2,3,2,4,2,3,2,1
+Arjun Mehta,25,Pune,Action,3,4,5,5,4,2,3,2
+Simran Kaur,22,Chandigarh,Sci-Fi,5,5,3,4,5,5,5,4
+Rohit Yadav,26,Lucknow,Action,2,2,5,5,2,1,2,1
+Ananya Patel,21,Ahmedabad,Sci-Fi,5,4,3,4,5,4,4,5
+Karan Malhotra,23,Delhi,Action,2,3,5,5,2,2,2,1
+Sneha Joshi,22,Pune,Sci-Fi,5,5,3,4,4,5,5,4
+Vivek Kumar,24,Patna,Thriller,4,5,4,3,5,4,4,5
+Pooja Sharma,20,Delhi,Romance,2,2,2,4,1,2,2,1
+Aditya Jain,23,Gurugram,Sci-Fi,5,5,2,3,5,5,4,5
+Riya Kapoor,21,Mumbai,Romance,3,3,2,4,2,3,2,2
+Mohit Arora,25,Noida,Action,2,3,5,5,2,1,2,1
+Ishita Gupta,22,Jaipur,Sci-Fi,5,5,3,4,5,4,5,4
+Yash Bansal,24,Chandigarh,Thriller,4,5,4,3,5,5,4,5
+Kavya Nair,23,Kochi,Romance,2,3,2,4,2,2,2,1
+Harsh Agarwal,22,Delhi,Sci-Fi,5,5,3,4,5,5,5,5
+Meera Iyer,21,Chennai,Romance,2,2,1,4,,,,
