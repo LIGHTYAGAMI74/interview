@@ -1,0 +1,9 @@
+AI vs ML vs Deep Learning?
+supervised Learning?
+explain EDA, Data Cleaning , Data preprocesssing 
+
+
+/// coding questions
+
+1. write the code for insurance predication model according to the give file insurance.csv  
+2. A new user joins Netflix and has not watched anything yet. How would you recommend movies to them?

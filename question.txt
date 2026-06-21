@@ -1,0 +1,34 @@
+                   ┌──────────────┐
+                   │ User Signup  │
+                   └──────┬───────┘
+                          │
+                          ▼
+               ┌────────────────────┐
+               │ Preference Survey  │
+               └─────────┬──────────┘
+                         │
+                         ▼
+              ┌─────────────────────┐
+              │ Content-Based Model │
+              └─────────┬───────────┘
+                        │
+                        ▼
+                 Initial Movies
+                        │
+                        ▼
+                 User Watches
+                        │
+                        ▼
+               Interaction Logs
+                        │
+                        ▼
+             Feature Engineering
+                        │
+                        ▼
+          Collaborative Filtering
+                        │
+                        ▼
+               Ranking Model
+                        │
+                        ▼
+              Final Recommendation
